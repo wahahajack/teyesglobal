@@ -322,9 +322,9 @@ export const newsArticles: NewsArticle[] = [
       {
         "type": "list",
         "items": [
-          "<strong>Staging:</strong> one controlled installation with full pre- and post-update records.",
-          "<strong>Limited dealer release:</strong> a small group of matching configurations handled by installers who can report results and stop the rollout.",
-          "<strong>General release:</strong> only the product and starting-version groups supported by the instructions and accumulated results."
+          "Staging: one controlled installation with full pre- and post-update records.",
+          "Limited dealer release: a small group of matching configurations handled by installers who can report results and stop the rollout.",
+          "General release: only the product and starting-version groups supported by the instructions and accumulated results."
         ]
       },
       {
@@ -372,9 +372,9 @@ export const newsArticles: NewsArticle[] = [
       {
         "type": "list",
         "items": [
-          "<strong>Release to the matching group:</strong> the defined requirements passed in the recorded configuration.",
-          "<strong>Hold for support:</strong> instructions, recovery details or a required function remain unresolved.",
-          "<strong>Do not release to this group:</strong> the staged configuration failed a required check."
+          "Release to the matching group: the defined requirements passed in the recorded configuration.",
+          "Hold for support: instructions, recovery details or a required function remain unresolved.",
+          "Do not release to this group: the staged configuration failed a required check."
         ]
       },
       {
@@ -390,12 +390,16 @@ export const newsArticles: NewsArticle[] = [
         "text": "Official sources"
       },
       {
-        "type": "list",
-        "items": [
-          "<a href=\"https://forum.dudu-auto.com/d/4540-duduos-38-official-release-is-now-rolling-out\">DUDUAUTO, DUDUOS 3.8 official release, 28 November 2026</a>",
-          "<a href=\"https://www.atotodirect.com/blogs/guides/how-to-update-atoto-firmware\">ATOTO, Firmware Update Guide</a>",
-          "<a href=\"https://www.teyes.uk/pages/firmwares\">TEYES UK, Firmwares / Diagrams / Layouts</a>"
-        ]
+        "type": "paragraph",
+        "text": "<a href=\"https://forum.dudu-auto.com/d/4540-duduos-38-official-release-is-now-rolling-out\">DUDUAUTO, DUDUOS 3.8 official release, 28 November 2026</a>"
+      },
+      {
+        "type": "paragraph",
+        "text": "<a href=\"https://www.atotodirect.com/blogs/guides/how-to-update-atoto-firmware\">ATOTO, Firmware Update Guide</a>"
+      },
+      {
+        "type": "paragraph",
+        "text": "<a href=\"https://www.teyes.uk/pages/firmwares\">TEYES UK, Firmwares / Diagrams / Layouts</a>"
       }
     ]
   },

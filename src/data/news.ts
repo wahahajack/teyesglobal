@@ -86,11 +86,10 @@ export const newsArticles: NewsArticle[] = [
     date: "2026-11-30",
     updatedAt: "2026-11-30",
     "excerpt": "Android head-unit firmware checklist for dealers: identify the exact unit, stage one installation, verify integrations, record results and plan recovery.",
-    image: "/assets/news/automechanika-2026-cc4-pro-display.webp",
-    "imageAlt": "TEYES CC4 PRO head unit and camera accessories displayed at Automechanika Frankfurt 2026",
-    "imageWidth": 1200,
-    "imageHeight": 675,
-    "imageCaption": "Illustrative product display only. This image does not document a firmware update, compatibility result or hands-on test.",
+    image: "",
+    "imageAlt": "",
+    "imageWidth": 0,
+    "imageHeight": 0,
     "cta": {
       "title": "Planning a controlled firmware rollout?",
       "description": "Bring the exact model, current software, target vehicle, integration package and observed issue into the distribution discussion.",
@@ -109,14 +108,6 @@ export const newsArticles: NewsArticle[] = [
       {
         "type": "paragraph",
         "text": "This guide is an operational checklist for dealers, distributors and installers. It does not replace the manufacturer's instructions, confirm compatibility for a particular vehicle or report a TEYESGLOBAL hands-on firmware test."
-      },
-      {
-        "type": "image",
-        "src": "/assets/news/android-head-unit-firmware-rollout.svg",
-        "alt": "Dealer firmware rollout sequence from unit identification through staged verification and controlled release",
-        "caption": "Suggested configuration-bound firmware rollout sequence for dealers and installers.",
-        "width": 1200,
-        "height": 675
       },
       {
         "type": "heading",

@@ -217,3 +217,8 @@ The following are correctly retained as **pre-merge implementation gates**, not 
 ### Final verdict
 
 **PASS FOR PR CREATION**
+
+
+## Owner-requested visual revision — 30 November 2026
+
+Jack requested removal of the unrelated article imagery rather than substituting another weakly related asset. The implementation removes the hero and inline illustration from the article, uses the existing image-free listing placeholder, falls back to the site-wide social image, and omits the NewsArticle image property for this article. The earlier exact-head approval request is superseded; this revised head requires fresh independent review and exact-version approval before merge.

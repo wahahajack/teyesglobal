@@ -79,11 +79,11 @@ Secondary hypotheses:
 ## Technical/editorial plan
 
 - Use the existing NewsArticle and BreadcrumbList rendering; do not add FAQ, Product or certification markup.
-- Create a 1200 × 675 PNG or WebP rendering of the five-stage process visual—identify configuration → freeze inputs → stage one unit → verify functions → controlled rollout—for the hero, Open Graph/Twitter cards and NewsArticle image. Retain an accessible SVG inline only if it adds value.
+- Owner visual decision (30 November 2026): publish the article without a hero or inline illustration rather than reuse a product image that does not document the firmware workflow. Use the existing image-free news-card placeholder; use the site's generic social image; omit the NewsArticle image property for this article.
 - Alt: `Dealer firmware rollout sequence from unit identification through staged verification and controlled release`
 - Caption: `Suggested configuration-bound firmware rollout sequence for dealers and installers.`
 - Use the site's supported `seoTitle` field for the HTML title only if it is present in the current article type and renderer; otherwise use the H1/title as the title element and remove the separate SEO-title proposal. Do not add a dormant metadata field.
-- Verify rendered title/meta/H1, canonical, robots, structured data, image dimensions/alt, category listing, sitemap and mobile layout on the exact preview.
+- Verify rendered title/meta/H1, canonical, robots, structured data, absence of article imagery, category listing, sitemap and mobile layout on the exact preview.
 - Before merge, require a named TEYES technical reviewer to check the workflow and all TEYES-specific wording against current approved documentation. Record the reviewer and reviewed commit only after that review occurs; do not invent attribution.
 - Final legal/safety position: operational guidance only; manufacturer instructions and exact-product support take priority.
 

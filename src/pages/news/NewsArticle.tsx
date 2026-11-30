@@ -104,7 +104,7 @@ const NewsArticlePage = () => {
     datePublished: article.date,
     dateModified: article.updatedAt ?? article.date,
     url,
-    image: new URL(article.image, BASE_URL).href,
+    ...(article.image ? { image: new URL(article.image, BASE_URL).href } : {}),
     author: { "@type": "Organization", "@id": `${BASE_URL}/#organization`, name: editorialByline.writerName, url: `${BASE_URL}${editorialByline.profilePath}` },
     ...(article.reviewedBy
       ? { reviewedBy: { "@type": "Person", name: article.reviewedBy } }

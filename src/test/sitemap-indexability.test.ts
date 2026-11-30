@@ -48,7 +48,7 @@ function createDistFixture() {
       "@type": "NewsArticle",
       datePublished: metadata.date,
       dateModified: metadata.updatedAt || metadata.date,
-      image,
+      ...(metadata.image ? { image } : {}),
     })}</script>` : "";
     const robots = landingRoutes.includes(route) ? "noindex, nofollow" : "index, follow";
     const html = `<!doctype html><html><head><title>${escapeHtml(route)} fixture</title>
@@ -84,6 +84,9 @@ describe("sitemap indexing policy", () => {
     for (const route of commercialRoutes) expect(getIndexableRoutes()).toContain(route);
     expect(getIndexableRoutes([])).not.toContain("/news/industry");
     expect(getIndexableRoutes()).toContain("/news/industry");
+    const imageFreeArticle = getNewsMetadata().find((article) => article.slug === "android-head-unit-firmware-update-checklist-dealers");
+    expect(imageFreeArticle?.image).toBe("");
+    expect(getIndexableRoutes()).toContain("/news/industry/android-head-unit-firmware-update-checklist-dealers");
   });
 
   it("keeps the committed sitemap consistent and utility resources excluded", () => {

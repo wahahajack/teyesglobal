@@ -79,14 +79,14 @@ export const newsCategories: {
 
 export const newsArticles: NewsArticle[] = [
   {
-    "slug": "android-head-unit-firmware-update-checklist-dealers",
-    "category": "industry",
-    "title": "Android Head Unit Firmware Update Checklist for Dealers and Installers",
+    slug: "android-head-unit-firmware-update-checklist-dealers",
+    category: "industry",
+    title: "Android Head Unit Firmware Update Checklist for Dealers and Installers",
     "seoTitle": "Android Head Unit Firmware Update Checklist for Dealers",
-    "date": "2026-11-30",
-    "updatedAt": "2026-11-30",
+    date: "2026-11-30",
+    updatedAt: "2026-11-30",
     "excerpt": "Android head-unit firmware checklist for dealers: identify the exact unit, stage one installation, verify integrations, record results and plan recovery.",
-    "image": "/assets/news/automechanika-2026-cc4-pro-display.webp",
+    image: "/assets/news/automechanika-2026-cc4-pro-display.webp",
     "imageAlt": "TEYES CC4 PRO head unit and camera accessories displayed at Automechanika Frankfurt 2026",
     "imageWidth": 1200,
     "imageHeight": 675,

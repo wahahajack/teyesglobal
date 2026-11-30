@@ -25,17 +25,26 @@ describe("news reading and metadata", () => {
   it.each(newsArticles)("uses the correct image, dates and CTA for $slug", async (article) => {
     const { container } = renderRoute(`/news/${article.category}/${article.slug}/`);
     const body = container.querySelector("article")!;
-    const hero = body.querySelector('img[loading="eager"]')!;
-    expect(hero).toHaveAttribute("width", String(article.imageWidth));
-    expect(hero).toHaveAttribute("height", String(article.imageHeight));
-    expect(hero).toHaveAttribute("alt", article.imageAlt);
-    expect(body.querySelectorAll(`img[src="${article.image}"]`)).toHaveLength(1);
+    const hero = body.querySelector('img[loading="eager"]');
+    if (article.image) {
+      expect(hero).toHaveAttribute("width", String(article.imageWidth));
+      expect(hero).toHaveAttribute("height", String(article.imageHeight));
+      expect(hero).toHaveAttribute("alt", article.imageAlt);
+      expect(body.querySelectorAll(`img[src="${article.image}"]`)).toHaveLength(1);
+    } else {
+      expect(hero).toBeNull();
+      expect(body.querySelectorAll("figure img")).toHaveLength(0);
+    }
     expect(within(body).getByRole("link", { name: article.cta.label })).toHaveAttribute("href", article.cta.href);
     expect(body.querySelector(`time[datetime="${article.date}"]`)).not.toBeNull();
     expect(body.querySelector(`time[datetime="${article.updatedAt}"]`)).not.toBeNull();
-    await waitFor(() => expect(document.querySelector('meta[property="og:image"]')).toHaveAttribute("content", `https://teyesglobal.com${article.image}`));
+    await waitFor(() => expect(document.querySelector('meta[property="og:image"]')).toHaveAttribute("content", article.image ? `https://teyesglobal.com${article.image}` : "https://teyesglobal.com/og-image.webp"));
     const schema = [...document.querySelectorAll('script[type="application/ld+json"]')].map(el => JSON.parse(el.textContent!)).find(value => value["@type"] === "NewsArticle");
-    expect(schema.image).toBe(`https://teyesglobal.com${article.image}`);
+    if (article.image) {
+      expect(schema.image).toBe(`https://teyesglobal.com${article.image}`);
+    } else {
+      expect(schema.image).toBeUndefined();
+    }
     expect(schema.dateModified).toBe(article.updatedAt);
   });
 

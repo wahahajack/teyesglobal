@@ -113,7 +113,7 @@ export function parseNewsMetadata(source) {
     const date = readStringProperty(objectSource, 'date');
     const updatedAt = readStringProperty(objectSource, 'updatedAt');
     const image = readStringProperty(objectSource, 'image');
-    if (slug && category && title && date && image) metadata.push({ slug, category, title, date, updatedAt, image });
+    if (slug && category && title && date) metadata.push({ slug, category, title, date, updatedAt, image });
     index += objectSource.length - 1;
   }
   return metadata;

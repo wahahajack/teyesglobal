@@ -157,7 +157,11 @@ for (const route of routes) {
     } else {
       if (metadata && schema.datePublished !== metadata.date) fail(route, `datePublished mismatch: got ${schema.datePublished}, expected ${metadata.date}`);
       if (metadata && schema.dateModified !== (metadata.updatedAt || metadata.date)) fail(route, `dateModified mismatch: got ${schema.dateModified}, expected ${metadata.updatedAt || metadata.date}`);
-      if (schema.image !== expectedImage) fail(route, `NewsArticle image mismatch: got ${schema.image}, expected ${expectedImage}`);
+      if (metadata?.image) {
+        if (schema.image !== expectedImage) fail(route, `NewsArticle image mismatch: got ${schema.image}, expected ${expectedImage}`);
+      } else if (schema.image !== undefined) {
+        fail(route, `image-free NewsArticle must omit schema.image (got ${schema.image})`);
+      }
     }
   }
 }

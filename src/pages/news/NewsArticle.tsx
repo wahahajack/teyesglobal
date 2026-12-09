@@ -24,6 +24,14 @@ const formatDate = (iso: string) =>
   });
 
 const BlockRenderer = ({ block }: { block: NewsArticleBlock }) => {
+  if (block.type === "gallery") {
+    return <div className="my-8 grid grid-cols-1 sm:grid-cols-2 gap-6" data-testid="article-gallery">
+      {block.images?.map((photo) => <figure key={photo.src} className="min-w-0">
+        <a href={photo.src} aria-label={`View full photo: ${photo.alt}`}><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" className="w-full h-auto max-h-[38rem] object-contain rounded-2xl" /></a>
+        <figcaption className="text-sm text-muted-foreground mt-3">{photo.caption}</figcaption>
+      </figure>)}
+    </div>;
+  }
   if (block.type === "heading") {
     return (
       <h2 className="text-xl md:text-2xl font-display font-bold mt-10 mb-4">
@@ -123,6 +131,12 @@ const NewsArticlePage = () => {
           },
         }
       : {}),
+    ...(article.blocks.some((block) => block.type === "gallery") ? {
+      associatedMedia: [{ src: article.image, alt: article.imageAlt, caption: article.imageCaption, width: article.imageWidth, height: article.imageHeight }, ...article.blocks.flatMap((block) => block.images ?? [])].map((photo) => ({
+        "@type": "ImageObject", contentUrl: new URL(photo.src, BASE_URL).href,
+        name: photo.alt, caption: photo.caption, width: photo.width, height: photo.height,
+      })),
+    } : {}),
     mainEntityOfPage: url,
   });
 
@@ -212,7 +226,7 @@ const NewsArticlePage = () => {
                 width={article.imageWidth}
                 height={article.imageHeight}
                 loading="eager"
-                className={`w-full ${article.imageFit === "contain" ? "h-auto object-contain" : "aspect-[4/3] md:aspect-[16/9] object-cover"} object-center mx-auto rounded-2xl border border-border/50`}
+                className={`w-full ${article.imageFit === "contain" ? (article.imageHeight > article.imageWidth ? "h-auto max-h-[42rem] object-contain" : "h-auto object-contain") : "aspect-[4/3] md:aspect-[16/9] object-cover"} object-center mx-auto rounded-2xl border border-border/50`}
               />
               {article.imageCaption && <figcaption className="text-center text-xs text-muted-foreground mt-3">{article.imageCaption}</figcaption>}
             </figure>

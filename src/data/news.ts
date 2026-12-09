@@ -5,7 +5,8 @@
 export type NewsCategory = "company" | "exhibitions" | "industry";
 
 export interface NewsArticleBlock {
-  type: "paragraph" | "heading" | "subheading" | "list" | "image" | "table";
+  type: "paragraph" | "heading" | "subheading" | "list" | "image" | "table" | "gallery";
+  images?: { src: string; alt: string; caption: string; width: number; height: number }[];
   text?: string;
   items?: string[];
   headers?: string[];
@@ -78,6 +79,148 @@ export const newsCategories: {
 ];
 
 export const newsArticles: NewsArticle[] = [
+{
+  slug: "automechanika-shanghai-2026",
+  category: "exhibitions",
+  title: "TEYES Celebrates a Successful Automechanika Shanghai 2026",
+  "seoTitle": "TEYES at Automechanika Shanghai 2026 – Exhibition Highlights",
+  date: "2026-12-09",
+  updatedAt: "2026-12-09",
+  "excerpt": "Explore TEYES highlights from Automechanika Shanghai 2026: CC4 Pro demonstrations, car audio displays and conversations with aftermarket professionals.",
+  image: "/assets/news/shanghai-2026/teyes-shanghai-2026-booth.webp",
+  "imageAlt": "Illuminated TEYES sign above the black and blue exhibition stand",
+  "imageWidth": 1080,
+  "imageHeight": 2337,
+  "imageCaption": "The TEYES stand brought head-unit demonstrations and car audio displays together.",
+  "imageFit": "contain",
+  "location": "National Exhibition and Convention Center (Shanghai), China",
+  "eventDates": "2–5 December 2026",
+  "cta": {
+    title: "Continue the conversation with TEYESGLOBAL",
+    "description": "Discuss product selection and cooperation for your market with the TEYES overseas B2B distribution and wholesale team.",
+    "label": "Become a TEYES Dealer",
+    "href": "/solutions/distributors/"
+  },
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "TEYES concluded a successful appearance at Automechanika Shanghai 2026, bringing its in-car entertainment and car audio products to the National Exhibition and Convention Center (Shanghai), China, from 2 to 5 December. Its stand combined hands-on demonstrations, product displays and space for face-to-face conversations, giving visitors an opportunity to explore the range in person and meet the team behind the exhibition presentation."
+    },
+    {
+      "type": "heading",
+      "text": "A stand built around the in-car experience"
+    },
+    {
+      "type": "paragraph",
+      "text": "An illuminated TEYES sign marked out the stand above black display walls and blue-lit counters. Head units and accessories were arranged at demonstration stations, while a dedicated wall presented car audio products. Together, these areas offered a practical introduction to the brand’s approach to in-car entertainment: a touchscreen interface at the centre of the dashboard, alongside products for the wider listening experience."
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-cc4-pro-display.webp",
+          "alt": "CC4 Pro branded demonstration counter with head units and accessories",
+          "caption": "The CC4 Pro display gave visitors a close view of head units and accompanying accessories.",
+          "width": 1080,
+          "height": 2337
+        },
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-touchscreen-experience.webp",
+          "alt": "Two visitors examining a touchscreen at the TEYES demonstration counter",
+          "caption": "Visitors explored the touchscreen interface at a demonstration station.",
+          "width": 1080,
+          "height": 2337
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The CC4 Pro presentation was a prominent part of the display. Visitors could examine the demonstration units at close range, with the TEYES CC4 Pro name clearly featured on the counter. The photographs capture people exploring the touchscreen and discussing products with representatives, placing the emphasis on direct experience rather than specifications alone. For readers reviewing the CC4 series after the event, the <a href=\"/products/cc4-pro/\">CC4 Pro product page</a> provides a starting point for comparing the model with their requirements."
+    },
+    {
+      "type": "heading",
+      "text": "Head units and car audio in one exhibition space"
+    },
+    {
+      "type": "paragraph",
+      "text": "The presentation extended beyond Android head units. Speakers and other audio products occupied an illuminated display wall, allowing visitors to view the car audio range alongside the infotainment demonstrations. This combination is relevant to automotive aftermarket businesses considering both dashboard upgrades and customers’ sound-system requirements. Readers can explore the <a href=\"/products/\">Android head unit range</a> and <a href=\"/car-audio/\">car audio systems and components</a> through the dedicated product pages."
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-car-audio-wall.webp",
+          "alt": "Speakers and other car audio products on an illuminated TEYES display wall",
+          "caption": "The car audio display complemented the head-unit demonstration counters.",
+          "width": 1080,
+          "height": 2337
+        },
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-table-discussion.webp",
+          "alt": "Visitors and TEYES representatives gathered around a meeting table",
+          "caption": "The stand included a seating area for face-to-face conversations.",
+          "width": 1080,
+          "height": 2337
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Conversations across the automotive aftermarket"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exhibition photographs show conversations at the counters and around the meeting table, as well as visitors taking a closer look at individual products. These exchanges were an important part of the stand experience, providing a setting for product questions and introductions. For dealers, distributors, wholesalers and professional installers, seeing the equipment in person creates a useful starting point for a more detailed discussion about product selection, vehicle applications and local customer needs."
+    },
+    {
+      "type": "paragraph",
+      "text": "The wider event underlined the international reach of the automotive aftermarket. In its <a href=\"https://automechanika-shanghai.hk.messefrankfurt.com/shanghai/en/press/press-releases/2026/AMS26_FR1.html\">7 December post-show announcement</a>, organiser Messe Frankfurt reported 7,696 exhibitors from 43 countries and regions, and 269,548 onsite visitors from 191 countries and regions; 30 percent of visitors were from overseas. These are figures for Automechanika Shanghai as a whole. The organiser also highlighted growth in new energy and connectivity, alongside innovation across established aftermarket sectors."
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-visitor-conversations.webp",
+          "alt": "Three-panel photo collage of visitors talking at TEYES product counters",
+          "caption": "Conversations continued around the product displays throughout the photographed scenes.",
+          "width": 1080,
+          "height": 2337
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Continuing the conversation after Shanghai"
+    },
+    {
+      "type": "paragraph",
+      "text": "For TEYES, the Shanghai presentation brought product innovation and personal interaction into the same space, supporting the brand’s continuing development in in-car technology. The exhibition has ended, but the product conversations can continue through TEYESGLOBAL, the overseas B2B distribution and wholesale platform for TEYES products. Businesses exploring a TEYES distributor relationship or TEYES wholesale opportunities can review the <a href=\"/solutions/distributors/\">dealer and distribution cooperation page</a> and contact the team with their market, business type and product interests."
+    },
+    {
+      "type": "heading",
+      "text": "More from the exhibition"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-product-demonstrations.webp",
+          "alt": "Three-panel photo collage showing counter discussions and hands-on product demonstrations",
+          "caption": "A closer look at product demonstrations and conversations on the stand.",
+          "width": 1080,
+          "height": 2337
+        },
+        {
+          "src": "/assets/news/shanghai-2026/teyes-shanghai-2026-accessory-display.webp",
+          "alt": "Two black TEYES accessories beside printed product information",
+          "caption": "Accessories and printed information formed part of the tabletop display.",
+          "width": 1080,
+          "height": 2337
+        }
+      ]
+    }
+  ]
+},
   {
     slug: "android-head-unit-firmware-update-checklist-dealers",
     category: "industry",

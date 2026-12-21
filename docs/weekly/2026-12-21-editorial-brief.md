@@ -80,6 +80,7 @@ Secondary hypotheses:
 - https://www.alpine-usa.com/alpine-approved
 - https://www.me-mag.news/industry-news/jvc-mobile-entertainment-announces-new-distribution-strategy-to-strengthen-dealer-support/
 - https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/
+- https://www.ceoutlook.com/2026/12/13/what-the-brand-shakeup-means-for-your-store/
 - https://www.ceoutlook.com/2026/12/14/sonobrands-opens-soundigital-xp-line-to-car-audio-dealers/
 - https://www.me-mag.news/industry-news/maxxsonics-expands-midwest-sales-network-with-dnr-sales-and-d-source-distributing/
 

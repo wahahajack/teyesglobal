@@ -184,3 +184,9 @@ None within this re-review scope.
 
 **PASS FOR PR CREATION** for the exact revised files and hashes listed above. Exact-head implementation review remains required before approval or merge, as specified in the brief.
 
+## Source-date correction addendum — 2026-12-21
+
+After the prior four-fix review, a targeted cross-source check found a further material ambiguity: the Mobile Electronics dealer-team paragraph says until April 2027, while its consumer paragraph says through April. CEoutlook's 13 December report explicitly specifies the end of March for U.S. dealer-facing field, sales and technical support. Neither supports a definite 30 April dealer cutoff or a warranty expiry date. The table, Sony body, source list, evidence and editorial brief were revised accordingly. The original hashes and verdict above apply only to the prior revision; do not rely on them as approval of this new head. A fresh exact-head preview review and Jack's explicit approval remain required before any merge.
+
+- https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/
+- https://www.ceoutlook.com/2026/12/13/what-the-brand-shakeup-means-for-your-store/

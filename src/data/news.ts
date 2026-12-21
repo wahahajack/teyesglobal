@@ -130,7 +130,7 @@ export const newsArticles: NewsArticle[] = [
             "Category exit",
             "Specialist trade report citing a dealer letter",
             "Shipments reported to end 31 December 2026",
-            "Mobile Electronics reports that U.S. field, sales and technical support continues through April 2027",
+            "U.S. dealer support transitions in spring 2027; CEoutlook reports field, sales and technical support through the end of March",
             "Confirm detailed warranty terms, remaining inventory and case ownership by account"
           ],
           [
@@ -205,7 +205,7 @@ export const newsArticles: NewsArticle[] = [
       },
       {
         "type": "paragraph",
-        "text": "Mobile Electronics' <a href=\"https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/\">19 December report</a> says Sony is leaving aftermarket car audio worldwide, with dealer shipments ending 31 December 2026 and its U.S. field, sales and technical team remaining through April 2027. The report also says detailed warranty terms were not available there."
+        "text": "Mobile Electronics' <a href=\"https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/\">19 December report</a> says Sony is leaving aftermarket car audio worldwide, with dealer shipments ending 31 December 2026. U.S. dealer support transitions in spring 2027: <a href=\"https://www.ceoutlook.com/2026/12/13/what-the-brand-shakeup-means-for-your-store/\">CEoutlook's 13 December report</a> puts the end of field, sales and technical support at the end of March, while Mobile Electronics describes the team as remaining until April. Detailed warranty terms were not available in the Mobile Electronics report; confirm your account's last support date and warranty/RMA route separately."
       },
       {
         "type": "paragraph",
@@ -389,6 +389,10 @@ export const newsArticles: NewsArticle[] = [
       {
         "type": "paragraph",
         "text": "<a href=\"https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/\">Mobile Electronics, Sony exit clarification, 19 December 2026</a>"
+      },
+      {
+        "type": "paragraph",
+        "text": "<a href=\"https://www.ceoutlook.com/2026/12/13/what-the-brand-shakeup-means-for-your-store/\">CEoutlook, U.S. dealer-support transition, 13 December 2026</a>"
       },
       {
         "type": "paragraph",

@@ -10,7 +10,7 @@ This article compares the published channel changes and provides a transition re
 
 | Brand/program | Change type | Source/evidence type | Published effective date or status | Dealer-facing responsibility described by the source | Dealer questions / TEYESGLOBAL analysis |
 |---|---|---|---|---|---|
-| Sony aftermarket car audio | Category exit | Specialist trade report citing a dealer letter | Shipments reported to end 31 December 2026 | Mobile Electronics reports that U.S. field, sales and technical support continues through April 2027 | Confirm detailed warranty terms, remaining inventory and case ownership by account |
+| Sony aftermarket car audio | Category exit | Specialist trade report citing a dealer letter | Shipments reported to end 31 December 2026 | U.S. dealer support transitions in spring 2027; CEoutlook reports field, sales and technical support through the end of March | Confirm detailed warranty terms, remaining inventory and case ownership by account |
 | Alpine U.S. | Exclusive-distributor handoff | Official Alps Alpine/VOXX release and Alpine policy page | 1 January 2027 | VOXX leads U.S. sales, distribution, marketing, support and service; Alps Alpine keeps brand ownership and product development/production management | Confirm account-by-account ordering, open-order and open-RMA handoff |
 | JVC Mobile Entertainment U.S. | Rep-to-distributor model change | Attributable JVC announcement carried by Mobile Electronics | 1 January 2027 | JVC's announcement says the network moves from independent representatives to distribution | Confirm the final authorized distributor, territory and support contacts for each dealer |
 | SounDigital XP through Sonobrands | Authorized-dealer program expansion | Sonobrands announcement carried by CEoutlook | Opened to independent retailers in December 2026 | Published program includes MAP online/offline, own-site sales at MAP, serial tracking and a one-year “Instant Swap” warranty process | Confirm dealer pricing, qualification and measured replacement performance |
@@ -34,7 +34,7 @@ The operating question is whether the dealer has received those account-specific
 
 ## Sony: an exit requires a sell-through and support plan
 
-Mobile Electronics' [19 December report](https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/) says Sony is leaving aftermarket car audio worldwide, with dealer shipments ending 31 December 2026 and its U.S. field, sales and technical team remaining through April 2027. The report also says detailed warranty terms were not available there.
+Mobile Electronics' [19 December report](https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/) says Sony is leaving aftermarket car audio worldwide, with dealer shipments ending 31 December 2026. U.S. dealer support transitions in spring 2027: [CEoutlook's 13 December report](https://www.ceoutlook.com/2026/12/13/what-the-brand-shakeup-means-for-your-store/) puts the end of field, sales and technical support at the end of March, while Mobile Electronics describes the team as remaining until April. Detailed warranty terms were not available in the Mobile Electronics report; confirm your account's last support date and warranty/RMA route separately.
 
 A dealer holding Sony inventory therefore needs two separate records: the sell-through plan for physical stock, and the service path for products already sold or installed. The end of shipments does not by itself define the warranty administrator, parts path or replacement policy for every case.
 
@@ -129,5 +129,6 @@ For a TEYES distribution discussion, provide the country or territory, business 
 - [Alpine USA, Alpine Approved authorized-channel page](https://www.alpine-usa.com/alpine-approved)
 - [JVC Mobile Entertainment distribution-strategy announcement, 30 October 2026](https://www.me-mag.news/industry-news/jvc-mobile-entertainment-announces-new-distribution-strategy-to-strengthen-dealer-support/)
 - [Mobile Electronics, Sony exit clarification, 19 December 2026](https://www.me-mag.news/industry-news/is-sony-leaving-car-audio-what-drivers-and-dealers-need-to-know/)
+- [CEoutlook, U.S. dealer-support transition, 13 December 2026](https://www.ceoutlook.com/2026/12/13/what-the-brand-shakeup-means-for-your-store/)
 - [CEoutlook, Sonobrands/SounDigital XP dealer-program announcement, 14 December 2026](https://www.ceoutlook.com/2026/12/14/sonobrands-opens-soundigital-xp-line-to-car-audio-dealers/)
 - [Mobile Electronics, Maxxsonics Midwest network announcement, 16 December 2026](https://www.me-mag.news/industry-news/maxxsonics-expands-midwest-sales-network-with-dnr-sales-and-d-source-distributing/)

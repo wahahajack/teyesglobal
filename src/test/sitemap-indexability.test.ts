@@ -87,6 +87,11 @@ describe("sitemap indexing policy", () => {
     const imageFreeArticle = getNewsMetadata().find((article) => article.slug === "android-head-unit-firmware-update-checklist-dealers");
     expect(imageFreeArticle?.image).toBe("");
     expect(getIndexableRoutes()).toContain("/news/industry/android-head-unit-firmware-update-checklist-dealers");
+    const channelTransitionArticle = getNewsMetadata().find((article) => article.slug === "us-car-audio-distribution-changes-2027");
+    expect(channelTransitionArticle?.date).toBe("2026-12-21");
+    expect(channelTransitionArticle?.updatedAt).toBe("2026-12-21");
+    expect(channelTransitionArticle?.image).toBe("");
+    expect(getIndexableRoutes()).toContain("/news/industry/us-car-audio-distribution-changes-2027");
   });
 
   it("keeps the committed sitemap consistent and utility resources excluded", () => {

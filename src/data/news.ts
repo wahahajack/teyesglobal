@@ -80,24 +80,24 @@ export const newsCategories: {
 
 export const newsArticles: NewsArticle[] = [
   {
-    "slug": "us-car-audio-distribution-changes-2027",
-    "category": "industry",
-    "title": "U.S. Car Audio Distribution Changes for 2027: A Dealer Transition Checklist",
-    "seoTitle": "U.S. Car Audio Distribution Changes for 2027: Dealer Checklist",
-    "date": "2026-12-21",
-    "updatedAt": "2026-12-21",
-    "excerpt": "Compare the Sony, Alpine, JVC, SounDigital and Maxxsonics channel changes affecting U.S. car-audio dealers in 2027, with a transition checklist.",
-    "image": "",
-    "imageAlt": "",
-    "imageWidth": 0,
-    "imageHeight": 0,
-    "cta": {
+    slug: "us-car-audio-distribution-changes-2027",
+    category: "industry",
+    title: "U.S. Car Audio Distribution Changes for 2027: A Dealer Transition Checklist",
+    seoTitle: "U.S. Car Audio Distribution Changes for 2027: Dealer Checklist",
+    date: "2026-12-21",
+    updatedAt: "2026-12-21",
+    excerpt: "Compare the Sony, Alpine, JVC, SounDigital and Maxxsonics channel changes affecting U.S. car-audio dealers in 2027, with a transition checklist.",
+    image: "",
+    imageAlt: "",
+    imageWidth: 0,
+    imageHeight: 0,
+    cta: {
       "title": "Planning a 2027 car-audio line or channel transition?",
       "description": "Share the country or territory, business type, target customers and vehicles, product categories and approximate order plan for a market-specific discussion.",
       "label": "Discuss distribution",
       "href": "/contact/?inquiry=distribution"
     },
-    "blocks": [
+    blocks: [
       {
         "type": "paragraph",
         "text": "U.S. car-audio dealers enter 2027 with several different channel changes happening at once: Mobile Electronics reports that Sony is leaving aftermarket car audio, Alpine is transferring U.S. distribution and support responsibilities to VOXX, JVC is moving to a distributor-based network, SounDigital's regional distributor is opening a dealer program, and Maxxsonics is adding a Midwest representative and stocking distributor."
